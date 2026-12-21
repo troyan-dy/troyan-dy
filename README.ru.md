@@ -21,6 +21,7 @@ Python-разработчик и тимлид из Москвы. Проекти�
 
 - [cross-review](https://github.com/troyan-dy/cross-review): плагин Claude Code для перекрёстного ревью. Claude, Codex и опционально Gemini через MCP читают одно изменение в настраиваемой панели, проверяют находки друг друга по коду, а оставшиеся споры разбирает модератор.
 - [codex-collab](https://github.com/troyan-dy/codex-collab): навык Claude Code, с которым Claude до начала работы обсуждает с Codex план, техническую развилку или готовый код, и весь диалог виден.
+- [agentic-gateflow](https://github.com/troyan-dy/agentic-gateflow): эталонный бэкенд на FastAPI с поэтапным оркестратором агентного SDLC и трёхуровневыми проверками качества.
 - **Плагины для OpenCode Desktop**: расширения интерфейса для OpenCode Desktop — [дерево агентов](https://github.com/troyan-dy/opencode-desktop-agent-tree), [оформление панелей](https://github.com/troyan-dy/opencode-desktop-panel-appearance), [палитра One Dark Pro](https://github.com/troyan-dy/opencode-desktop-vscode-palette), [компактная квота](https://github.com/troyan-dy/opencode-desktop-compact-quota), [левая панель](https://github.com/troyan-dy/opencode-desktop-left-panel) и [логотип нового чата](https://github.com/troyan-dy/opencode-desktop-chat-wordmark).
 - [remplanner-skills](https://github.com/troyan-dy/remplanner-skills): навыки для планировки квартиры с агентом. Обведи план БТИ, расскажи, как живёшь, получи планировки с проверкой эргономики и открой каждую в RemPlanner.
 
@@ -33,7 +34,7 @@ Python-разработчик и тимлид из Москвы. Проекти�
 
 ## Браузерные игры
 
-Все три открываются в браузере, ставить ничего не нужно.
+Все открываются в браузере, ставить ничего не нужно.
 
 <table>
   <tr>
@@ -66,3 +67,11 @@ Python-разработчик и тимлид из Москвы. Проекти�
     </td>
   </tr>
 </table>
+
+- **VELOCITY** ([Играть](https://troyan-dy.github.io/VELOCITY/) · [Исходники](https://github.com/troyan-dy/VELOCITY)): гонка на время над океаном на WebGL 2 — 6,43 км, 36 ворот, автономная сборка в один HTML-файл.
+- **Трамвайное бюро** ([Играть](https://troyan-dy.github.io/tramway-bureau/) · [Исходники](https://github.com/troyan-dy/tramway-bureau)): игра об управлении трамвайной сетью Приморска.
+
+## Карты и ИИ для Warcraft III
+
+- [wc3-castle-fight-perks-131](https://github.com/troyan-dy/wc3-castle-fight-perks-131): Castle Fight: Perks Edition для Warcraft III 1.31.1 — драфт зданий, 76 перков и матчи с ИИ-ботами.
+- [wc3-holy-war-bots](https://github.com/troyan-dy/wc3-holy-war-bots): мод карты Holy Wars для Warcraft III с ИИ-ботами на 22 архетипах, переработанным турниром и режимом Unlimited Mode.

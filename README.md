@@ -21,6 +21,7 @@ Reach me on [Telegram](https://t.me/troyandu).
 
 - [cross-review](https://github.com/troyan-dy/cross-review): a Claude Code plugin for cross-vendor code review. Claude, Codex and optionally Gemini via MCP review the same change in a configurable panel, check each other's findings against the code, and a moderator settles remaining disagreements.
 - [codex-collab](https://github.com/troyan-dy/codex-collab): a Claude Code skill that makes Claude talk a plan, a technical choice or finished code through with Codex in a visible dialogue before acting.
+- [agentic-gateflow](https://github.com/troyan-dy/agentic-gateflow): a reference FastAPI backend with a phase-based agentic SDLC orchestrator and 3-layer quality gates.
 - **OpenCode Desktop plugins**: UI extensions for OpenCode Desktop — [agent tree](https://github.com/troyan-dy/opencode-desktop-agent-tree), [panel appearance](https://github.com/troyan-dy/opencode-desktop-panel-appearance), [One Dark Pro palette](https://github.com/troyan-dy/opencode-desktop-vscode-palette), [compact quota](https://github.com/troyan-dy/opencode-desktop-compact-quota), [left panel](https://github.com/troyan-dy/opencode-desktop-left-panel) and [chat wordmark](https://github.com/troyan-dy/opencode-desktop-chat-wordmark).
 - [remplanner-skills](https://github.com/troyan-dy/remplanner-skills): agent skills for planning an apartment layout. Trace the floor plan, tell the agent how you live, get layouts checked for ergonomics and open each one in RemPlanner. In Russian.
 
@@ -33,7 +34,7 @@ Reach me on [Telegram](https://t.me/troyandu).
 
 ## Browser games
 
-All three run in the browser, nothing to install.
+All run in the browser, nothing to install.
 
 <table>
   <tr>
@@ -66,3 +67,11 @@ All three run in the browser, nothing to install.
     </td>
   </tr>
 </table>
+
+- **VELOCITY** ([Play](https://troyan-dy.github.io/VELOCITY/) · [Source](https://github.com/troyan-dy/VELOCITY)): a WebGL 2 time-trial racer over the ocean — 6.43 km, 36 gates, built as a single offline HTML file.
+- **Tramway Bureau** ([Play](https://troyan-dy.github.io/tramway-bureau/) · [Source](https://github.com/troyan-dy/tramway-bureau)): a browser game about managing Primorsk's tramway network. In Russian.
+
+## Warcraft III maps & AI
+
+- [wc3-castle-fight-perks-131](https://github.com/troyan-dy/wc3-castle-fight-perks-131): Castle Fight: Perks Edition for Warcraft III 1.31.1 — building drafts, 76 perks and AI bots. In Russian.
+- [wc3-holy-war-bots](https://github.com/troyan-dy/wc3-holy-war-bots): a Warcraft III Holy Wars map mod with 22-archetype AI bots, a tournament overhaul and Unlimited Mode.
